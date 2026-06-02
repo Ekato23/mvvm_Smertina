@@ -6,6 +6,7 @@ import androidx.lifecycle.ViewModel;
 import com.example.mvvm_smertina.datas.apis.WeatherApi;
 import com.example.mvvm_smertina.datas.callbacks.MyResponseCallback;
 import com.example.mvvm_smertina.domains.models.Day;
+import com.example.mvvm_smertina.domains.models.WeatherResponse;
 import com.google.gson.GsonBuilder;
 import java.time.LocalDate;
 import java.time.format.TextStyle;
